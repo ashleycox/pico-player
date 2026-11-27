@@ -263,3 +263,7 @@ Important routes:
 Copyright (c) 2026 Ashley Cox
 
 Pico Player is licensed under the GNU General Public License, version 3 (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full terms.
+
+## Support
+
+If you found Pico Player useful and you’d like to support my work, you can [make a donation](https://www.paypal.com/donate/?hosted_button_id=WMLX4PLED9PRE). There’s no pressure or hard sell. Pico Player is and always will be free.
