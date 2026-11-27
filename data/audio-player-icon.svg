@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Pico Player audio icon</title>
+  <desc id="desc">A teal rounded square app icon with a cream speaker disc, orange play triangle, and sound wave arcs.</desc>
+  <rect width="128" height="128" rx="26" fill="#0f766e"/>
+  <circle cx="57" cy="64" r="36" fill="#fff6ea"/>
+  <circle cx="57" cy="64" r="21" fill="#d7ebe6"/>
+  <circle cx="57" cy="64" r="8" fill="#0f766e"/>
+  <path d="M48 47v34l28-17-28-17Z" fill="#ef7d4f"/>
+  <path d="M87 47c8 9 8 25 0 34" fill="none" stroke="#fff6ea" stroke-width="8" stroke-linecap="round"/>
+  <path d="M99 36c15 15 15 41 0 56" fill="none" stroke="#ef7d4f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="32" cy="96" r="5" fill="#ef7d4f"/>
+  <rect x="42" y="92" width="26" height="8" rx="4" fill="#13262f" opacity=".22"/>
+</svg>
