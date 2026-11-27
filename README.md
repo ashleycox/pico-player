@@ -257,3 +257,9 @@ Important routes:
 - If `pico-player.local` does not resolve, use the IP address shown by the setup page/router. mDNS availability depends on the client network.
 - If microphone mode says to open HTTPS, install and trust the local certificate, then open the `https://` URL.
 - If HTTPS breaks after a DHCP IP change, reboot after the device receives its new IP so the firmware can regenerate the leaf certificate for that address.
+
+## License
+
+Copyright (c) 2026 Ashley Cox
+
+Pico Player is licensed under the GNU General Public License, version 3 (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full terms.
