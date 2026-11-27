@@ -260,8 +260,6 @@ Important routes:
 
 ## License
 
-Copyright (c) 2026 Ashley Cox
-
 Pico Player is licensed under the GNU General Public License, version 3 (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full terms.
 
 ## Support
