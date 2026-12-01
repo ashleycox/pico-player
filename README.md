@@ -1,3 +1,5 @@
+<img src="data/audio-player-icon.svg" alt="Pico Player icon" width="96" height="96">
+
 # Pico Player Pico W Firmware
 
 Pico Player turns a Raspberry Pi Pico W into a small WiFi audio player with its own browser interface. This project was originally created as a remote dog caller, but the firmware is general-purpose: upload compatible WAV files, play them from a phone or computer, use repeat or loop playback, and optionally stream microphone audio over HTTPS. Audio is stored in LittleFS and played through a MAX98357 I2S Class-D amplifier.
